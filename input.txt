@@ -1,0 +1,7 @@
+Apple:Red,Green,Yellow
+Clementine:Orange,Red
+Apricot:Orange,Yellow,Red
+Grape:Purple,Green
+Kiwi:Green,Brown
+Watermelon:Red,Green
+Fig:Purple,Green
